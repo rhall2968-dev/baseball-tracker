@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T19:14:01.544Z",
+  "generatedAt": "2026-11-29T19:37:59.758Z",
   "seasonStart": "2026-03-26",
-  "endDate": "2026-12-12",
+  "endDate": "2026-12-13",
   "games": [
     {
       "date": "2026-03-26",
@@ -70227,12 +70227,6 @@
     ],
     "NYY": [
       {
-        "name": "Jazz Chisholm Jr.",
-        "slug": "jazz-chisholm-jr",
-        "fantasyTeam": "Bobby",
-        "fantasyTeamId": 8
-      },
-      {
         "name": "Ben Rice",
         "slug": "ben-rice",
         "fantasyTeam": "Jack",
@@ -70604,6 +70598,12 @@
       }
     ],
     "TOR": [
+      {
+        "name": "Jazz Chisholm Jr.",
+        "slug": "jazz-chisholm-jr",
+        "fantasyTeam": "Bobby",
+        "fantasyTeamId": 8
+      },
       {
         "name": "Vladimir Guerrero Jr.",
         "slug": "vladimir-guerrero-jr",
