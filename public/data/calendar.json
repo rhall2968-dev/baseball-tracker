@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T00:30:19.297Z",
+  "generatedAt": "2026-12-02T09:36:28.954Z",
   "seasonStart": "2026-03-26",
-  "endDate": "2026-12-15",
+  "endDate": "2026-12-16",
   "games": [
     {
       "date": "2026-03-26",
@@ -70111,6 +70111,12 @@
     ],
     "SD": [
       {
+        "name": "Jarren Duran",
+        "slug": "jarren-duran",
+        "fantasyTeam": "Bobby",
+        "fantasyTeamId": 8
+      },
+      {
         "name": "Jackson Merrill",
         "slug": "jackson-merrill",
         "fantasyTeam": "Cole",
@@ -70127,6 +70133,12 @@
         "slug": "manny-machado",
         "fantasyTeam": "Markus",
         "fantasyTeamId": 2
+      },
+      {
+        "name": "Seiya Suzuki",
+        "slug": "seiya-suzuki",
+        "fantasyTeam": "Ryan",
+        "fantasyTeamId": 4
       }
     ],
     "SEA": [
@@ -70239,6 +70251,12 @@
         "fantasyTeamId": 6
       },
       {
+        "name": "Luis Arraez",
+        "slug": "luis-arraez",
+        "fantasyTeam": "Jack",
+        "fantasyTeamId": 6
+      },
+      {
         "name": "Cody Bellinger",
         "slug": "cody-bellinger",
         "fantasyTeam": "Joey",
@@ -70343,12 +70361,6 @@
         "slug": "michael-busch",
         "fantasyTeam": "Ryan",
         "fantasyTeamId": 4
-      },
-      {
-        "name": "Seiya Suzuki",
-        "slug": "seiya-suzuki",
-        "fantasyTeam": "Ryan",
-        "fantasyTeamId": 4
       }
     ],
     "MIN": [
@@ -70417,12 +70429,6 @@
         "slug": "adley-rutschman",
         "fantasyTeam": "Austin",
         "fantasyTeamId": 7
-      },
-      {
-        "name": "Jarren Duran",
-        "slug": "jarren-duran",
-        "fantasyTeam": "Bobby",
-        "fantasyTeamId": 8
       },
       {
         "name": "Willson Contreras",
@@ -70543,12 +70549,6 @@
         "slug": "kyle-schwarber",
         "fantasyTeam": "Austin",
         "fantasyTeamId": 7
-      },
-      {
-        "name": "Luis Arraez",
-        "slug": "luis-arraez",
-        "fantasyTeam": "Jack",
-        "fantasyTeamId": 6
       },
       {
         "name": "Trea Turner",
