@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T22:42:46.002Z",
+  "generatedAt": "2026-12-10T01:51:19.312Z",
   "season": 2026,
   "pitchers": [
     {
@@ -11481,7 +11481,7 @@
       "mlbTeam": "NYY",
       "mlbTeamId": 147,
       "pitchHand": "L",
-      "age": 33,
+      "age": 34,
       "totalPitches": 1438,
       "pitches": [
         {
@@ -20377,7 +20377,7 @@
       "mlbTeam": "HOU",
       "mlbTeamId": 117,
       "pitchHand": "R",
-      "age": 29,
+      "age": 30,
       "totalPitches": 530,
       "pitches": [
         {
@@ -21529,7 +21529,7 @@
       "mlbTeam": "SF",
       "mlbTeamId": 137,
       "pitchHand": "L",
-      "age": 23,
+      "age": 24,
       "totalPitches": 419,
       "pitches": [
         {
