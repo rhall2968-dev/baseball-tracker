@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T09:01:08.985Z",
+  "generatedAt": "2026-12-16T05:18:43.937Z",
   "season": 2026,
   "pitchers": [
     {
@@ -17441,7 +17441,7 @@
       "mlbTeam": "MIA",
       "mlbTeamId": 146,
       "pitchHand": "R",
-      "age": 32,
+      "age": 33,
       "totalPitches": 766,
       "pitches": [
         {
@@ -20441,7 +20441,7 @@
       "mlbTeam": "SF",
       "mlbTeamId": 137,
       "pitchHand": "R",
-      "age": 27,
+      "age": 28,
       "totalPitches": 530,
       "pitches": [
         {
