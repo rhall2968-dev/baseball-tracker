@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:23:58.421Z",
+  "generatedAt": "2026-12-18T17:00:23.465Z",
   "season": 2026,
   "pitchers": [
     {
@@ -839,26 +839,26 @@
         {
           "code": "CU",
           "description": "Curveball",
-          "pitchCount": 383,
+          "pitchCount": 384,
           "totalPitches": 2959,
-          "percentage": 0.12943561,
-          "averageSpeed": 79.4955368302872
+          "percentage": 0.12977357,
+          "averageSpeed": 79.50609813281248
         },
         {
           "code": "ST",
           "description": "Sweeper",
-          "pitchCount": 169,
+          "pitchCount": 173,
           "totalPitches": 2959,
-          "percentage": 0.05711389,
-          "averageSpeed": 82.37818037278105
+          "percentage": 0.058465697,
+          "averageSpeed": 82.40391735838148
         },
         {
           "code": "SL",
           "description": "Slider",
-          "pitchCount": 118,
+          "pitchCount": 113,
           "totalPitches": 2959,
-          "percentage": 0.03987834,
-          "averageSpeed": 83.1269904915254
+          "percentage": 0.038188577,
+          "averageSpeed": 83.11034142477874
         },
         {
           "code": "CS",
@@ -1553,7 +1553,7 @@
       "mlbTeam": "CWS",
       "mlbTeamId": 145,
       "pitchHand": "R",
-      "age": 26,
+      "age": 27,
       "totalPitches": 2878,
       "pitches": [
         {
@@ -2505,7 +2505,7 @@
       "mlbTeam": "CLE",
       "mlbTeamId": 114,
       "pitchHand": "L",
-      "age": 26,
+      "age": 27,
       "totalPitches": 2748,
       "pitches": [
         {
