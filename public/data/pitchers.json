@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T20:30:58.962Z",
+  "generatedAt": "2026-12-22T18:25:37.530Z",
   "season": 2026,
   "pitchers": [
     {
@@ -14201,7 +14201,7 @@
       "mlbTeam": "LAA",
       "mlbTeamId": 108,
       "pitchHand": "R",
-      "age": 25,
+      "age": 26,
       "totalPitches": 1106,
       "pitches": [
         {
@@ -24385,7 +24385,7 @@
       "mlbTeam": "CWS",
       "mlbTeamId": 145,
       "pitchHand": "L",
-      "age": 32,
+      "age": 33,
       "totalPitches": 134,
       "pitches": [
         {
