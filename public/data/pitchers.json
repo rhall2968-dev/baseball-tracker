@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:35:01.404Z",
+  "generatedAt": "2026-12-28T21:46:05.018Z",
   "season": 2026,
   "pitchers": [
     {
@@ -1321,7 +1321,7 @@
       "mlbTeam": "TOR",
       "mlbTeamId": 141,
       "pitchHand": "R",
-      "age": 30,
+      "age": 31,
       "totalPitches": 2895,
       "pitches": [
         {
