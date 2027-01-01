@@ -2,7 +2,7 @@
   {
     "id": 131,
     "name": "Jake Bauers",
-    "mlbTeam": "BOS",
+    "mlbTeam": "MIL",
     "mlbId": 641343,
     "gamesPlayed": 154,
     "totalScore": 364,
@@ -226,7 +226,7 @@
   {
     "id": 146,
     "name": "Luis García Jr.",
-    "mlbTeam": "NYY",
+    "mlbTeam": "WSH",
     "mlbId": 671277,
     "gamesPlayed": 150,
     "totalScore": 306,
@@ -322,7 +322,7 @@
   {
     "id": 345,
     "name": "Liam Hicks",
-    "mlbTeam": "TB",
+    "mlbTeam": "MIA",
     "mlbId": 689414,
     "gamesPlayed": 155,
     "totalScore": 299,
@@ -530,7 +530,7 @@
   {
     "id": 239,
     "name": "Alec Bohm",
-    "mlbTeam": "KC",
+    "mlbTeam": "PHI",
     "mlbId": 664761,
     "gamesPlayed": 153,
     "totalScore": 282,
@@ -930,7 +930,7 @@
   {
     "id": 157,
     "name": "Royce Lewis",
-    "mlbTeam": "LAD",
+    "mlbTeam": "MIN",
     "mlbId": 668904,
     "gamesPlayed": 125,
     "totalScore": 233,
@@ -962,7 +962,7 @@
   {
     "id": 217,
     "name": "Cedric Mullins",
-    "mlbTeam": "TEX",
+    "mlbTeam": "TB",
     "mlbId": 656775,
     "gamesPlayed": 136,
     "totalScore": 227,
@@ -1026,7 +1026,7 @@
   {
     "id": 278,
     "name": "Daulton Varsho",
-    "mlbTeam": "PHI",
+    "mlbTeam": "HOU",
     "mlbId": 662139,
     "gamesPlayed": 132,
     "totalScore": 223,
